@@ -1,0 +1,277 @@
+:root {
+    --navy: #081426;
+    --deep-blue: #102a4c;
+    --blue: #176b91;
+    --cyan: #68d9e8;
+    --gold: #d9b86c;
+    --pale-gold: #f3e4b7;
+    --paper: #eef3f7;
+    --ink: #17263a;
+}
+
+body {
+    background: var(--paper);
+    background-image: radial-gradient(ellipse at top, rgba(35, 101, 145, 0.13), transparent 55%);
+    color: var(--ink);
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* Navigation */
+.navbar-shell {
+    background: linear-gradient(110deg, #050c18, var(--navy), #173958);
+    border-bottom: 1px solid var(--gold);
+}
+
+.navbar {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+}
+
+.navbar-brand {
+    color: var(--pale-gold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.navbar-brand:hover {
+    color: var(--gold);
+}
+
+.navbar-brand::before {
+    content: "✦";
+    color: var(--cyan);
+    margin-right: 0.6rem;
+}
+
+.navbar-text {
+    color: #c8d9e8;
+    letter-spacing: 0.06em;
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(135deg, #071426, #123c64, #071426);
+    border-bottom: 3px solid var(--gold);
+}
+
+.hero h1 {
+    letter-spacing: 0.04em;
+    text-shadow: 0 0 22px rgba(104, 217, 232, 0.25);
+}
+
+.hero .lead {
+    color: #d2e4f1;
+}
+
+/* Headings and search panel */
+main h2,
+main h3 {
+    color: var(--deep-blue);
+}
+
+main section.bg-white {
+    border: 1px solid #d6e0e9;
+    border-top: 3px solid var(--gold);
+    border-radius: 0.75rem;
+}
+
+.form-label {
+    color: var(--deep-blue);
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    border-color: #cbd8e4;
+    background-color: #fbfdff;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 0.2rem rgba(23, 107, 145, 0.16);
+}
+
+/* Back Button */
+#backlink {
+    color: var(--deep-blue);
+    border-color: var(--ink);
+}
+
+#backlink:hover {
+    background-color: var(--pale-gold);
+}
+
+/* Cards */
+.card {
+    background-color: #ffffff;
+    border: 1px solid var(--deep-blue);
+    border-radius: 10px;
+}
+
+/* Servant Artwork */
+.servant-artwork {
+    width: 100%;
+    max-height: 600px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.ascension-controls {
+    display: flex;
+    justify-content: center;
+    gap: 0.4rem;
+    padding: 0.75rem 1rem 1rem;
+    border-top: 1px solid #d6e0e9;
+}
+
+.ascension-controls .btn {
+    flex: 1;
+    max-width: 5rem;
+    border: 1px solid var(--blue);
+    border-radius: 0.4rem;
+    background-color: var(--paper);
+    color: var(--deep-blue);
+    font-weight: 600;
+}
+
+.ascension-controls .btn:hover,
+.ascension-controls .btn.active {
+    background-color: var(--blue);
+    color: #ffffff;
+}
+
+/* Servant Class */
+#servantDetailClass {
+    background-color: var(--deep-blue);
+    color: var(--cyan);
+    padding: 0.5rem 1rem;
+    letter-spacing: 1px;
+}
+
+/* Servant Rarity */
+#servantDetailRarity {
+    color: var(--gold);
+    letter-spacing: 2px;
+}
+
+/* Servant Name */
+#servantName {
+    color: var(--navy);
+    font-weight: 700;
+}
+
+/* Section Headings */
+.section-heading {
+    color: var(--deep-blue);
+    font-weight: 700;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 0.5rem;
+}
+
+/* Parameters */
+.servant-stat {
+    background-color: #ffffff;
+    border: 1px solid var(--deep-blue);
+}
+
+.servant-stat .h4 {
+    color: var(--blue);
+}
+
+/* Command Cards */
+.command-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 76px;
+    min-height: 42px;
+    padding: 0.6rem 1rem;
+    border: 2px solid rgba(255, 255, 255, 0.55);
+    border-radius: 0.5rem;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-align: center;
+    text-transform: uppercase;
+    box-shadow: 0 2px 4px rgba(8, 20, 38, 0.18);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.command-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(8, 20, 38, 0.25);
+}
+
+/* Stats */
+#servantStats th {
+    background-color: var(--deep-blue);
+    color: var(--paper);
+}
+
+#servantStats td {
+    background-color: var(--paper);
+    color: var(--ink);
+}
+
+/* Biography Accordion */
+#servantBio .accordion-item {
+    border: 1px solid var(--deep-blue);
+    margin-bottom: 0.5rem;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#servantBio .accordion-button {
+    background-color: var(--deep-blue);
+    color: var(--paper);
+    font-weight: 600;
+    box-shadow: none;
+}
+
+#servantBio .accordion-button::after {
+    filter: brightness(0) invert(1);
+}
+
+#servantBio .accordion-button:not(.collapsed) {
+    background-color: var(--navy);
+    color: var(--cyan);
+}
+
+#servantBio .accordion-body {
+    background-color: #ffffff;
+    color: var(--ink);
+    line-height: 1.8;
+    white-space: pre-line;
+}
+
+/* Noble Phantasm */
+.np-artwork {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    border-radius: 8px;
+    background-color: var(--paper);
+    padding: 0.25rem;
+}
+
+#npName {
+    color: var(--deep-blue);
+    font-weight: 700;
+}
+
+#servantNpDescription {
+    color: var(--ink);
+    line-height: 1.8;
+}
+
+/* Loading */
+#loadingMessage {
+    color: var(--blue);
+}
+
+/* Error */
+#errorMessage {
+    border-radius: 8px;
+}

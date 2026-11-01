@@ -4,7 +4,7 @@ var elServantList = document.getElementById("servantList");
 var page = 1;
 var perPage = 20;
 var finalPage = 1;
-
+// List
 const getServants = async () => {
     elServantList.innerHTML = '';
     const response = await fetch('https://api.atlasacademy.io/export/NA/nice_servant_lore.json');
@@ -23,9 +23,9 @@ const getServants = async () => {
     var startIndex = (page - 1) * perPage;
     var endIndex = Math.min(startIndex + perPage, playableServants.length);
 
-    for(var i = startIndex; i < endIndex; i++){
+    for (var i = startIndex; i < endIndex; i++) {
         const servant = playableServants[i];
-        
+
         servantList.innerHTML += `
                 <div class="card">
                     <div class="card-body d-flex align-items-center gap-4">
@@ -39,8 +39,13 @@ const getServants = async () => {
                         </h5>
     
                         <span class="badge bg-success">
-                            ${servant.className}
+                            ${servant.className.toUpperCase()}
                         </span>
+
+                        <a href="view.html?collectionNo=${servant.collectionNo}&page=${page}"
+                           class="btn btn-primary btn-sm ms-auto">
+                            View Details
+                        </a>
                     </div>
                 </div>
             `;
