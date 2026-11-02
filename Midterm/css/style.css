@@ -92,6 +92,45 @@ main section.bg-white {
     box-shadow: 0 0 0 0.2rem rgba(23, 107, 145, 0.16);
 }
 
+/* Pagination */
+.pagination-nav {
+    display: flex;
+}
+
+.pagination {
+    gap: 0.5rem;
+    margin-bottom: 0;
+}
+
+.pagination .page-link {
+    border: 1px solid #b8cad9;
+    border-radius: 0.45rem;
+    background-color: var(--paper);
+    color: var(--deep-blue);
+    font-weight: 600;
+    text-align: center;
+    transition: background-color 0.15s ease, border-color 0.15s ease,
+        color 0.15s ease, transform 0.15s ease;
+}
+
+.pagination .page-item:first-child .page-link,
+.pagination .page-item:last-child .page-link {
+    min-width: 6rem;
+}
+
+.pagination .page-link:hover {
+    background-color: var(--deep-blue);
+    color: var(--cyan);
+    transform: translateY(-1px);
+}
+
+.pagination .page-item.active .page-link {
+    border-color: var(--deep-blue);
+    background-color: var(--deep-blue);
+    color: var(--cyan);
+    box-shadow: 0 0.2rem 0.5rem rgba(8, 20, 38, 0.2);
+}
+
 /* Back Button */
 #backlink {
     color: var(--deep-blue);
@@ -107,6 +146,66 @@ main section.bg-white {
     background-color: #ffffff;
     border: 1px solid var(--deep-blue);
     border-radius: 10px;
+}
+
+/* Servant List */
+#servantList .card {
+    overflow: hidden;
+    border: 1px solid #c5d5e2;
+    border-left: 4px solid var(--blue);
+    border-radius: 0.75rem;
+    box-shadow: 0 0.3rem 0.8rem rgba(8, 20, 38, 0.08);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+#servantList .card:hover {
+    border-color: var(--gold);
+    box-shadow: 0 0.6rem 1.2rem rgba(8, 20, 38, 0.15);
+    transform: translateY(-2px);
+}
+
+#servantList .card-body {
+    min-height: 92px;
+    padding: 0.75rem 1.25rem;
+    background: linear-gradient(100deg, #ffffff, #f3f8fb);
+}
+
+#servantList img {
+    flex: 0 0 70px;
+    border: 2px solid #c5d5e2;
+    box-shadow: 0 0 0 3px rgba(104, 217, 232, 0.12);
+}
+
+#servantList h5 {
+    flex: 1 1 auto;
+    min-width: 0;
+    color: var(--deep-blue);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+#servantList .badge {
+    padding: 0.5rem 0.7rem;
+    border: 1px solid rgba(104, 217, 232, 0.35);
+    border-radius: 999px;
+    background-color: var(--deep-blue);
+    color: var(--cyan);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+}
+
+#servantList .btn {
+    border: 1px solid var(--blue);
+    background-color: var(--blue);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+#servantList .btn:hover {
+    border-color: var(--ink);
+    background-color: var(--deep-blue);
+    color: var(--cyan);
 }
 
 /* Servant Artwork */

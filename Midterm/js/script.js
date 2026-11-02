@@ -38,7 +38,7 @@ const getServants = async () => {
                             #${servant.collectionNo} ${servant.name}
                         </h5>
     
-                        <span class="badge bg-success">
+                        <span class="badge">
                             ${servant.className.toUpperCase()}
                         </span>
 
